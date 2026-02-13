@@ -1,0 +1,280 @@
+/* ── RESET & BASE ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #2d2d2d;
+  background: #ffffff;
+  line-height: 1.7;
+}
+
+/* ── NAVBAR ── */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #1a2e4a;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #c8d8e8;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, #1a2e4a 0%, #2a4a72 60%, #1e3a5f 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 6rem 2rem 5rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: #a8c4df;
+  margin-bottom: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #4a90d9;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #357abd;
+  transform: translateY(-1px);
+}
+
+/* ── SECTIONS ── */
+.section {
+  padding: 5rem 2rem;
+}
+
+.section-light {
+  background: #f5f7fa;
+}
+
+.section-dark {
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1a2e4a;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #4a90d9;
+  display: inline-block;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* ── SERVICE CARDS ── */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.card {
+  background: #f5f7fa;
+  border: 1px solid #dce4ee;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 24px rgba(26, 46, 74, 0.12);
+  transform: translateY(-3px);
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a2e4a;
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 0.75rem;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+  color: #555;
+  font-size: 0.93rem;
+}
+
+.card ul li {
+  margin-bottom: 0.3rem;
+}
+
+/* ── CONTACT ── */
+.contact-container p {
+  max-width: 640px;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info {
+  margin-bottom: 2rem;
+}
+
+.contact-info p {
+  margin-bottom: 0.4rem;
+}
+
+.contact-info a {
+  color: #4a90d9;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  gap: 0.75rem;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #1a2e4a;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #c0cfe0;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #2d2d2d;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #4a90d9;
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: #1a2e4a;
+  color: #7a9ab8;
+  text-align: center;
+  padding: 1.5rem 2rem;
+  font-size: 0.88rem;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .tagline {
+    font-size: 1.05rem;
+  }
+
+  .navbar {
+    padding: 0 1rem;
+  }
+
+  .nav-links {
+    gap: 1.2rem;
+  }
+
+  .section {
+    padding: 3.5rem 1.25rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

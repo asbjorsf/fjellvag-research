@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fjellvåg Research AS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-logo">Fjellvåg Research AS</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Fjellvåg Research AS</h1>
+      <p class="tagline">Advanced Materials Science Consulting</p>
+      <a href="#services" class="btn">Our Services</a>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section section-light">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        Fjellvåg Research AS is an independent Norwegian consultancy specialising in the analytical
+        characterisation of advanced materials. We combine state-of-the-art experimental techniques
+        with deep expertise in crystallography and microstructural analysis to deliver precise,
+        actionable insights for industry and research institutions.
+      </p>
+      <p>
+        Based in Norway, we collaborate with clients across the materials, energy, and manufacturing
+        sectors — providing high-quality analysis, data interpretation, and technical reporting.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section id="services" class="section section-dark">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="cards">
+
+        <!-- SEM -->
+        <div class="card">
+          <div class="card-icon">&#128300;</div>
+          <h3>Scanning Electron Microscopy (SEM)</h3>
+          <p>
+            High-resolution imaging of material surfaces, fracture faces, and microstructures.
+            Combined with Energy Dispersive Spectroscopy (EDS) for elemental composition mapping,
+            we provide detailed microstructural analysis for:
+          </p>
+          <ul>
+            <li>Metals, alloys, and coatings</li>
+            <li>Ceramics and composites</li>
+            <li>Polymers and thin films</li>
+            <li>Failure and fracture analysis</li>
+          </ul>
+        </div>
+
+        <!-- XRD -->
+        <div class="card">
+          <div class="card-icon">&#128202;</div>
+          <h3>X-Ray Diffraction (XRD) Analysis</h3>
+          <p>
+            Phase identification and quantification in crystalline materials using powder and
+            single-crystal X-ray diffraction. Our XRD services cover:
+          </p>
+          <ul>
+            <li>Phase identification in multi-component systems</li>
+            <li>Thin film and residual stress analysis</li>
+            <li>Texture and preferred orientation studies</li>
+            <li>Applications in alloys, geological samples, and battery materials</li>
+          </ul>
+        </div>
+
+        <!-- Rietveld -->
+        <div class="card">
+          <div class="card-icon">&#128207;</div>
+          <h3>Rietveld Refinement</h3>
+          <p>
+            Advanced whole-pattern fitting of XRD data for precise crystal structure determination
+            and quantitative phase analysis. We deliver:
+          </p>
+          <ul>
+            <li>Full crystal structure determination from powder data</li>
+            <li>Quantitative phase analysis (weight fractions)</li>
+            <li>Lattice parameter, crystallite size, and microstrain determination</li>
+            <li>Applications in phase transformations, battery materials, and mineralogy</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section section-light">
+    <div class="container contact-container">
+      <h2>Contact Us</h2>
+      <p>Interested in a consulting assignment or have questions about our services? Reach out — we are happy to discuss your needs.</p>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:contact@fjellvag-research.no">contact@fjellvag-research.no</a></p>
+        <p><strong>Location:</strong> Norway</p>
+      </div>
+
+      <form class="contact-form" action="mailto:contact@fjellvag-research.no" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Describe your project or question..." required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>&copy; 2026 Fjellvåg Research AS &nbsp;|&nbsp; Org.nr. [placeholder] &nbsp;|&nbsp; Norway</p>
+  </footer>
+
+</body>
+</html>
